@@ -1,10 +1,11 @@
 ### Withhold Receiver
 
 ```Typescript
-Listen.to.sender<T>(sender: T).withhold.receiver<T>(receiver: T): IConnection<T>;
+Listen.to.sender<T>(sender: T).withhold.receiver<T>(receiver: T)
+    : IConnection<T>;
 ```
 
-Removes a previously created connection between `sender` and `receiver`.
+Removes a previously created [```IConnection<T>```](./IConnection) between `sender` and `receiver`.
 
 ```Typescript
 class MyClass {
