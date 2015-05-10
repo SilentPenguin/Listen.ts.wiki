@@ -6,7 +6,7 @@
 
 The messenger decorator marks a member as a messenger.
 
-When calling a messenger, any connections will be triggered. The original implementation will also be called.
+When calling a messenger, the messenger body will be called. Any connected messengers and [receivers](./Receiver) will also be called.
 
 ```typescript
 class MyClass {
