@@ -1,6 +1,6 @@
 ## Listen.ts
 
-### [To] (./To)
+### [IConnection] (./IConnection)
 
 ### [@sender] (./Sender)
 
