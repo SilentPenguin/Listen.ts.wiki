@@ -4,7 +4,7 @@
 Listen.to.sender<T extends Function>(sender: T).with.receiver(receiver: T) : IConnection<T>;
 ```
 
-Creates an [IConnection](./Connection) between `sender` and `receiver`. This connection will be activated whenever `sender` is called.
+Creates an [`IConnection`](./Connection) between `sender` and `receiver`. This connection will be activated whenever `sender` is called.
 
 ```Typescript
 class MyClass {
