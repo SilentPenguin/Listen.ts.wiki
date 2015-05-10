@@ -1,4 +1,4 @@
-## Listen To Sender
+### Listen To Sender
 ```Typescript
 Listen.to.sender<T extends Function>(sender: T): ISenderQuery<T>
 ```
