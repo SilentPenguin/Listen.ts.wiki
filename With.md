@@ -1,0 +1,21 @@
+### With Receiver
+
+```Typescript
+Listen.to.sender<T extends Function>(sender: T).with.receiver(receiver: T);
+```
+
+Creates a connection between `sender` and `receiver`. This connection will be activated whenever `sender` is called.
+
+```Typescript
+class MyClass {
+    @sender
+    sender(value: any){ }
+    @receiver
+    receiver(value: any){ }
+    constructor() {
+        Listen.to.sender(this.sender).with.receiver(this.receiver);
+    }
+}
+```
+
+
