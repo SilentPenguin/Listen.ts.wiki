@@ -4,6 +4,9 @@
 
 ### [ISenderQuery] (./ISenderQuery)
 
+- [with](./With)
+- [withhold] (./Withhold)
+
 ### [IConnection] (./IConnection)
 
 ### [@sender] (./Sender)
