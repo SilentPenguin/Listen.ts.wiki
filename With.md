@@ -18,4 +18,22 @@ class MyClass {
 }
 ```
 
+### With Function
 
+```Typescript
+Listen.to.sender<T extends Function>(sender: T).with.function(func: T) : IConnection<T>;
+```
+
+Uses a function as a receiver instead of a method.
+
+```Typescript
+class MyClass {
+    @sender
+    sender(value: any){ }
+}
+
+function MyReceiver(value: any) { }
+
+var instance = new MyClass();
+Listen.to.sender(instance.sender).with.function(MyReceiver);
+```
