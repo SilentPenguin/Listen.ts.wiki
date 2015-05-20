@@ -19,7 +19,7 @@ class MyClass {
     }
 
     @receiver
-    secondReceiver() {
+    receiver() {
         console.log("logs second");
     }
     
