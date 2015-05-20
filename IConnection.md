@@ -11,6 +11,7 @@
 
 | Property                   | Description                                      |
 |----------------------------|--------------------------------------------------|
+| `always(): void`           | Clears a previously attached condition.          |
 | `when(condition: T): void` | Attaches a condition to the function, that will cause the receiver to only be triggered when the condition function returns true   |
 
 ### Example
