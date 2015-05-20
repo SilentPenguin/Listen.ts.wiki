@@ -8,5 +8,5 @@ interface ISenderQuery<T>
 
 | Property                 | Description                    |
 |--------------------------|--------------------------------|
-| [with](./With)         | constructs new connections.    |
-| [withhold](./Withhold) | destroys previous connections. |
+| [`with`](./With)         | constructs new connections.    |
+| [`withhold`](./Withhold) | destroys previous connections. |
