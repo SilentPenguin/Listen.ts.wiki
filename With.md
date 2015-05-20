@@ -6,6 +6,8 @@ Listen.to.sender<T extends Function>(sender: T).with.receiver(receiver: T) : ICo
 
 Creates an [`IConnection<T>`](./IConnection) between `sender` and `receiver`. This connection will be activated whenever `sender` is called. If the connection already exists, it will be returned instead.
 
+The arguments, and return type, of `sender` must match those of `receiver`.
+
 ```Typescript
 class MyClass {
     @sender
@@ -25,6 +27,7 @@ Listen.to.sender<T extends Function>(sender: T).with.function(func: T) : IConnec
 ```
 
 Uses a function as a receiver instead of a method.
+The arguments, and return type, of `sender` must match those of `func`.
 
 ```Typescript
 class MyClass {
