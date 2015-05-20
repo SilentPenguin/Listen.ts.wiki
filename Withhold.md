@@ -1,7 +1,7 @@
 ### Withhold Receiver
 
 ```Typescript
-Listen.to.sender<T>(sender: T).withhold.receiver<T>(receiver: T)
+Listen.to.sender<T extends Function>(sender: T).withhold.receiver(receiver: T)
     : IConnection<T>;
 ```
 
@@ -36,8 +36,8 @@ class MyClass {
     sender(value: any){ }
 }
 
-function MyReceiver(value: any) { }
+function receiver(value: any) { }
 
 var instance = new MyClass();
-Listen.to.sender(instance.sender).with.function(MyReceiver);
+Listen.to.sender(instance.sender).with.function(receiver);
 ```
